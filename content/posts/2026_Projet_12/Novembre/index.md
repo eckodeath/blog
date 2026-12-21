@@ -33,7 +33,7 @@ materiel:
   - label: "Trépied"
     valeur: "-"
   - label: "Logiciel"
-    valeur: "Photos"
+    valeur: "-"
 
 # ── Lieu (optionnel) ──────────────────────────────────────────
 lieu:
@@ -44,7 +44,7 @@ lieu:
 prev_lien: "/posts/2026_projet_12/Octobre/"
 prev_titre: "Octobre"
 next_lien: "/posts/2026_projet_12/Decembre/"
-next_titre: "Decembre"
+next_titre: "Décembre"
 
 ---
 
