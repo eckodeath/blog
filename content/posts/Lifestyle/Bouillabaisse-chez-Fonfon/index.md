@@ -1,5 +1,5 @@
 ---
-title: "J'ai dégusté une bouillabaisse, ma deuxième fois à 40 ans"
+title: "J'ai dégusté une bouillabaisse, ma deuxième à 40 ans..."
 date: 2026-12-10
 draft: false
 tags: ["lifestyle", "dégustation", "restaurant", "gastronomie", "marseille"]
