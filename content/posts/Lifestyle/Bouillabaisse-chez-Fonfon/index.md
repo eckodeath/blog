@@ -1,7 +1,7 @@
 ---
 title: "J'ai dégusté une bouillabaisse, ma deuxième fois à 40 ans"
-date: 2026-11-02
-draft: true
+date: 2026-12-10
+draft: false
 tags: ["lifestyle", "dégustation", "restaurant", "gastronomie", "marseille"]
 categories: ["Journal"]
 description: ""
@@ -25,16 +25,16 @@ J'ai quitté Marseille à 12 ans avec mes parents. Ils sont revenus s'y installe
 Quand on cherche une adresse de référence, Chez Fonfon revient vite dans la bouche des gens. Le restaurant est installé depuis 1952 au Vallon des Auffes, un minuscule port de pêcheurs au pied de la corniche, avec ses barques de pêche alignées. Quatre générations de la même famille s'y sont succédé et la recette n'a pas changé depuis l'ouverture.
 
 <div class="medium-wide-image">
-  <img src="/posts/lifestyle/bouillabaisse-chez-fonfon/chez-fonfon-1.jpg" alt="Image un peu plus large que le texte" />
+  <img src="/posts/Lifestyle/Bouillabaisse-chez-Fonfon/chez-fonfon-1.jpg" alt="Image un peu plus large que le texte" />
 </div>
 
 <div class="medium-wide-image">
   <div class="side-by-side">
     <figure>
-      <img src="/posts/lifestyle/bouillabaisse-chez-fonfon/chez-fonfon-2.jpg" alt="Photo 2">
+      <img src="/posts/lifestyle/bouillabaisse-chez-Fonfon/chez-fonfon-2.jpg" alt="Photo 2">
     </figure>
     <figure>
-      <img src="/posts/lifestyle/bouillabaisse-chez-fonfon/chez-fonfon-3.jpg" alt="Photo 3">
+      <img src="/posts/lifestyle/bouillabaisse-chez-Fonfon/chez-fonfon-3.jpg" alt="Photo 3">
     </figure>
   </div>
 </div>
@@ -47,9 +47,44 @@ On y était en famille un midi. La lumière était idéale, un peu voilée par l
 
 Une bouillabaisse se mange en deux temps. D'abord le bouillon, avec les croûtons, la rouille et l'aïoli. Ensuite les poissons, servis avec les pommes de terre.
 
+<div class="medium-wide-image">
+  <div class="side-by-side">
+    <figure>
+      <img src="/posts/lifestyle/bouillabaisse-chez-Fonfon/chez-fonfon-4.jpg" alt="Photo 4">
+    </figure>
+    <figure>
+      <img src="/posts/lifestyle/bouillabaisse-chez-Fonfon/chez-fonfon-5.jpg" alt="Photo 5">
+    </figure>
+  </div>
+</div>
+
+<div class="medium-wide-image">
+  <div class="side-by-side">
+    <figure>
+      <img src="/posts/lifestyle/bouillabaisse-chez-Fonfon/chez-fonfon-6.jpg" alt="Photo 6">
+    </figure>
+    <figure>
+      <img src="/posts/lifestyle/bouillabaisse-chez-Fonfon/chez-fonfon-9.jpg" alt="Photo 9">
+    </figure>
+  </div>
+</div>
+
 Le serveur est venu nous présenter les poissons directement à table. Dès les premières minutes, il nous a dit de nous laisser porter par le moment et de vivre ça comme une expérience culinaire. Il faut dire qu'on avait le réflexe d'aider à débarrasser, les verres à vin par exemple, puisqu'on n'en boit pas. Il a fallu apprendre à rester assis.
 
 On en a conclu que cette bouillabaisse était meilleure qu'à Carry-le-Rouet. *Est-ce que c'est la différence d'âge qui nous a fait mieux l'apprécier ? Peut-être.* Mais l'ambiance s'est installée tout de suite, et ça, je ne l'avais pas ressenti la première fois.
+
+Les enfants ont fait un choix plus sobre même si leurs assiettes étaient sensationnelle. Voici les deux menus enfants (terre et mer) :
+
+<div class="medium-wide-image">
+  <div class="side-by-side">
+    <figure>
+      <img src="/posts/lifestyle/bouillabaisse-chez-Fonfon/chez-fonfon-7.jpg" alt="Photo 7">
+    </figure>
+    <figure>
+      <img src="/posts/lifestyle/bouillabaisse-chez-Fonfon/chez-fonfon-8.jpg" alt="Photo 8">
+    </figure>
+  </div>
+</div>
 
 ## Quarante ans pour y arriver
 
@@ -59,9 +94,10 @@ Avec ma femme, c'est exactement la question qui nous est venue en tête. Mes ret
 
 On a donc décidé de revenir passer un vrai week-end dans notre ville natale, prolongé ou non, en mode touristes. Pas d'inquiétude, vous en aurez le récit : ce sera l'occasions de réaliser un nouvel épisode de ma série « 72 hrs in... ».
 
-En attendant, si tu passes par Marseille, Chez Fonfon se trouve au 140 rue du Vallon des Auffes, dans le 7e arrondissement. Réservation presque obligatoire...
+En attendant, si tu passes par Marseille, tu trouveras Chez Fonfon au 140 rue du Vallon des Auffes, dans le 7e arrondissement. Réservation presque obligatoire...
 
----
+<br>
+<br>
 
 <p style="text-align: right;"> A bientôt sur <a href="https://eckodeath.netlify.app">eckodeath.fr</a>
 <p style="text-align: right;"> Kurt G.
