@@ -14,7 +14,7 @@ cover:
 <br>
 <br>
 
-En octobre, j'ai profité d'un week-end chez ma famille pour combler un trou dans mon CV de Marseillais : **manger une vraie bouillabaisse**, assis tranquillement, sans regarder l'heure. À 40 ans, c'est seulement la deuxième fois que ça m'arrive. La première, c'était il y a plus de dix ans, sur le port de Carry-le-Rouet. Pour un gamin né à Marseille, avouons que ça fait un peu honte... (ce qui me console c'est que pour ma femme c'est le même constat)
+En novembre, j'ai profité d'un week-end chez ma famille pour combler un trou dans mon CV de Marseillais : **manger une vraie bouillabaisse**, assis tranquillement, sans regarder l'heure. À 40 ans, c'est seulement la deuxième fois que ça m'arrive. La première, c'était il y a plus de dix ans, sur le port de Carry-le-Rouet. Pour un gamin né à Marseille, avouons que ça fait un peu honte... (ce qui me console c'est que pour ma femme c'est le même constat)
 
 ## Un Marseillais qui n'avait presque jamais goûté la bouillabaisse
 
@@ -23,6 +23,21 @@ J'ai quitté Marseille à 12 ans avec mes parents. Ils sont revenus s'y installe
 ## Pourquoi Fonfon ?
 
 Quand on cherche une adresse de référence, Chez Fonfon revient vite dans la bouche des gens. Le restaurant est installé depuis 1952 au Vallon des Auffes, un minuscule port de pêcheurs au pied de la corniche, avec ses barques de pêche alignées. Quatre générations de la même famille s'y sont succédé et la recette n'a pas changé depuis l'ouverture.
+
+<div class="medium-wide-image">
+  <img src="/posts/lifestyle/bouillabaisse-chez-fonfon/chez-fonfon-1.jpg" alt="Image un peu plus large que le texte" />
+</div>
+
+<div class="medium-wide-image">
+  <div class="side-by-side">
+    <figure>
+      <img src="/posts/lifestyle/bouillabaisse-chez-fonfon/chez-fonfon-2.jpg" alt="Photo 2">
+    </figure>
+    <figure>
+      <img src="/posts/lifestyle/bouillabaisse-chez-fonfon/chez-fonfon-3.jpg" alt="Photo 3">
+    </figure>
+  </div>
+</div>
 
 Fonfon fait aussi partie des tables qui ont signé la charte de la bouillabaisse, écrite en 1980 pour défendre le plat contre les versions bâclées. Elle impose au moins quatre poissons de roche de Méditerranée, et pas de homard. Quand on sait ce qui se vend parfois sur le Vieux-Port, ça rassure.
 
