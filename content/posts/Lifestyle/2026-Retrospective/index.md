@@ -1,6 +1,6 @@
 ---
 title: "2026 - Ma rétrospective personnelle"
-date: 2026-12-28
+date: 2026-12-26
 draft: true
 tags: ["rétrospective", "lifestyle", "journal", "bilan", "personnel", "2026", "minimalisme"]
 categories: ["Journal"]
@@ -59,15 +59,15 @@ cover:
 
 ### 2. Partager mes photos d'Irlande
 
-<p style="text-align: justify;">Celle-ci traînait depuis des mois. Je disais que j'allais partager les photos, que j'allais écrire un article, et je ne faisais ni l'un ni l'autre.</p>
+<p style="text-align: justify;">Celle-ci traînait depuis des mois. Je disais que j'allais partager les photos, que j'allais écrire un article et je ne faisais ni l'un ni l'autre.</p>
 
 <p style="text-align: justify;">C'est fait : l'Irlande a eu droit à trois articles. Ce voyage avait marqué un tournant dans ma reprise de la photo, il méritait mieux qu'un dossier sur un disque. Je peux enfin rayer la ligne, et arrêter de vous la promettre.</p>
 
 ### 3. Réveiller mon Instagram
 
-<p style="text-align: justify;">Il dormait, il ne dort plus : plus de 60 publications cette année, dont certaines avec jusqu'à 10 photos. Je ne cherchais ni des images parfaites ni des légendes philosophiques, seulement à montrer ce que je vois et ce qui me fait vibrer.</p>
+<p style="text-align: justify;">Il dormait, il ne dort plus : plus de 60 publications cette année et pour la plupart jusqu'à 10 photos. Je ne cherchais ni des images parfaites ni des légendes philosophiques, seulement à montrer ce que je vois et ce qui me fait vibrer au quotidien.</p>
 
-<p style="text-align: justify;">J'écrivais que la photographie n'a de sens que si elle est partagée. Les images sont sorties du téléphone et de l'appareil, c'était tout le but. Sur ce point, je suis satisfait.</p>
+<p style="text-align: justify;">J'écrivais que la photographie n'a de sens que si elle est partagée. Les images sont sorties du téléphone et de l'appareil et c'était tout le but. Sur ce point, je suis satisfait.</p>
 
 ### 4. Apprendre la finance et la bourse
 
@@ -79,19 +79,19 @@ cover:
 
 <p style="text-align: justify;">Aucune liste de janvier ne l'annonçait : je me suis découvert, ou plutôt redécouvert, une passion. Elle me prend aujourd'hui énormément de temps.</p>
 
-<p style="text-align: justify;">C'est la limite des résolutions. On organise son année au calme, en janvier, et quelque chose arrive qui n'avait demandé la permission à personne. Je ne vous en dis pas plus pour le moment, j'en parlerai dans les semaines à venir.</p>
+<p style="text-align: justify;">C'est la limite des résolutions. On organise son année au calme, en janvier et quelque chose arrive qui n'avait demandé la permission à personne. Je ne vous en dis pas plus pour le moment, j'en parlerai dans les semaines à venir dans un article dédié.</p>
 
 <h2 align="center">Ma fierté</h2>
 
 <p style="text-align: justify;">Être resté moi-même, fidèle à mon idéal. Surtout au travail, où une évolution de carrière s'est présentée et où j'ai choisi de la refuser.</p>
 
-<p style="text-align: justify;">Dire non à une progression ne se fête pas vraiment, personne ne vous félicite pour ça. On attend plutôt de vous que vous acceptiez et que vous soyez content. En janvier, je disais vouloir vivre intentionnellement et ne pas laisser la vie se vivre à ma place. Ce refus était un choix, et c'est le mien.</p>
+<p style="text-align: justify;">Dire non à une progression ne se fête pas vraiment, personne ne vous félicite pour ça. On attend plutôt de vous que vous acceptiez et que vous soyez content. En janvier, je disais vouloir vivre intentionnellement et ne pas laisser la vie se vivre à ma place. Ce refus était un choix, c'est le mien et j'en suis fier.</p>
 
 <h2 align="center">Mon regret</h2>
 
-<p style="text-align: justify;">Voir défiler ma vie au quotidien sans toujours avoir l'impression de la vivre pleinement. J'en parlais déjà dans l'article de mes 40 ans, et je n'ai pas fini d'y penser.</p>
+<p style="text-align: justify;">Voir défiler ma vie au quotidien sans toujours avoir l'impression de la vivre pleinement. J'en parlais déjà dans l'article : <a href="https://eckodeath.netlify.app/posts/40_ans/">Quarante ans...</a> et je n'ai pas fini d'y penser.</p>
 
-<p style="text-align: justify;">C'est étrange à écrire après avoir coché autant de cases. On peut faire son sport, marcher ses 10'000 pas, publier ses photos, et garder quand même cette sensation que les jours filent. Les habitudes remplissent bien les journées. Elles ne garantissent pas qu'on les ait savourées. Je n'ai pas la réponse, et je ne vais pas en inventer une pour finir sur une jolie note.</p>
+<p style="text-align: justify;">C'est étrange à écrire après avoir coché autant de cases. On peut faire son sport, marcher ses 10'000 pas, publier ses photos et garder quand même cette sensation que les jours filent et défilent. Les habitudes remplissent bien les journées. Elles ne garantissent pas qu'on les ait savourées. Je n'ai pas la réponse et je ne vais pas en inventer une pour finir sur une jolie note.</p>
 
 <h2 align="center">Et pour 2027 ?</h2>
 

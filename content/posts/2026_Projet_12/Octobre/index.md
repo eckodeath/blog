@@ -37,8 +37,8 @@ materiel:
 
 # ── Lieu (optionnel) ──────────────────────────────────────────
 lieu:
-  nom: "Château de Grimaud"
-  detail: "Var, France · 43°16′N 6°31′E"
+  nom: "Château de Najac"
+  detail: "Aveyron, France · 44°13′N 1°58′E"
 
 # ── Navigation prev / next ────────────────────────────────────
 prev_lien: "/posts/2026_projet_12/Septembre/"
@@ -48,10 +48,10 @@ next_titre: "Novembre"
 
 ---
 
-Le château de Grimaud surplombe le village, mais il n’en reste presque rien. Il est en grande partie détruit, sans toit, à l’exception de quelques tours. J’ai pris cette photo depuis l’une d’elles, à l’intérieur, dans une pièce restée couverte.
+Le château de Najac surplombe le village, mais il n’en reste presque rien. Il est en grande partie détruit, sans toit, à l’exception de quelques tours. J’ai pris cette photo depuis l’une d’elles, à l’intérieur, dans une pièce restée couverte.
 
 Là-dedans, il fait sombre. Les murs sont épais, la pierre est brute et la lumière ne vient que d’une ouverture étroite et haute percée dans le mur. Dehors, c’est un autre monde : plein soleil, un ciel bleu strié de nuages fins, de la verdure, quelques toits et des collines au fond. La magie du contraste...
 
 L’écart de lumière entre les deux est énorme. J’ai cadré au 24 mm de l’iPhone 16 Pro Max, face à l’ouverture, pour que la pierre sombre prenne presque toute l’image et que l’extérieur ne soit qu’une bande verticale, très claire.
 
-Cette photo a été prise lors d’un week-end en amoureux dans le golfe de Saint-Tropez. Il fera l’objet d’un article à part, qui prolonge la série « 72 hrs in… ».
+Cette photo a été prise lors d’un week-end où nous avons rendu visite à la famille de ma femme. Il fera certainement l’objet d’un article à part qui prolongera la série « 72 hrs in… ».
