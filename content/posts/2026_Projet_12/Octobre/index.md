@@ -48,7 +48,7 @@ next_titre: "Novembre"
 
 ---
 
-Le château de Najac surplombe le village, mais il n’en reste presque rien. Il est en grande partie détruit, sans toit, à l’exception de quelques tours. J’ai pris cette photo depuis l’une d’elles, à l’intérieur, dans une pièce restée couverte.
+Le château de Najac surplombe le village mais il n’en reste presque rien. Il est en grande partie détruit, sans toit, à l’exception de quelques tours. J’ai pris cette photo depuis l’une d’elles, à l’intérieur, dans une pièce restée couverte.
 
 Là-dedans, il fait sombre. Les murs sont épais, la pierre est brute et la lumière ne vient que d’une ouverture étroite et haute percée dans le mur. Dehors, c’est un autre monde : plein soleil, un ciel bleu strié de nuages fins, de la verdure, quelques toits et des collines au fond. La magie du contraste...
 

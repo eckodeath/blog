@@ -1,7 +1,7 @@
 ---
 title: "Projet 12 : Décembre 2026"
 layout: "photo-du-mois"
-date: 2026-12-30
+date: 2026-12-26
 draft: false
 tags: ["photographie", "projet 12", "2026", "lifestyle" ]
 categories: ["Photographie"]
